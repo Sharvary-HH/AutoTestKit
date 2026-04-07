@@ -52,8 +52,8 @@ flowchart TD
 
     E --> F{Test execution}
 
-    F --> G[✅ Test passes\nrecorded in report]
-    F --> H[❌ Test fails]
+    F --> G[Test passes\nrecorded in report]
+    F --> H[Test fails]
 
     H --> I[JiraPlugin hook fires\npytest_runtest_makereport]
     I --> J[Classify severity\nCritical / High / Medium / Low]
@@ -67,7 +67,7 @@ flowchart TD
     G --> P
 
     P --> Q[pytest-html renders\nreports/report.html]
-    Q --> R[📊 HTML report\npass/fail metrics + failure analysis]
+    Q --> R[HTML report\npass/fail metrics + failure analysis]
 
     R --> S[GitHub Actions uploads\nreport as artifact]
     O --> S
