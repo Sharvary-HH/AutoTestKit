@@ -385,4 +385,4 @@ After a workflow run:
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+NA.
